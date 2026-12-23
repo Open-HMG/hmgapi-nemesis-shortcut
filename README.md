@@ -1,5 +1,11 @@
 # hmgapi-nemesis-shortcut
 
+> **Retired with HMG-API 2.0.** HMG-API 2.0 no longer installs alongside NEMESIS, so this
+> mod is out of the 2.0 catalogue and release, and this repository is archived. Owners on
+> HMG-API 1.1 keep it: it stays in the 1.1 catalogue, and its package is still on
+> [HMG-API v1.0.2](https://github.com/Open-HMG/HMG-API/releases/tag/v1.0.2). Moving from
+> NEMESIS to HMG-API 2.0: see HMG-API's install page.
+
 **NEMESIS in the app menu**, a mod for [HMG-API](https://github.com/Open-HMG/HMG-API)
 on Hyundai, Kia and Genesis Gen5W head units: adds NEMESIS Manager to the all-apps
 menu, and offers "Open NEMESIS" as a ★ key action.
